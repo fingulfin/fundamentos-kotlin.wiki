@@ -37,6 +37,17 @@ Las variables se definen con al palabra **var**, y estas pueden reasignarse, tal
 Desarrolla un programa oara que puedas convertir 28 grados centrigados a Farenheit y otra para convetir 68 Farenheit a centigrados.
 
 ##  Conversion de datos
-La conversion de datos o prmocion entre tipos de datos es directa solo en caso de asignacion de un dato mas pequeño a uno mas grande. Cuando se requiera hacer la asignacion de uno grande a peque@o se debera aplicar un cating explicito. Como en el sigiente ejemplo.
+La conversion de datos o prmocion entre tipos de datos es NO ES directa en ningun caso. Para hacer conersion en reasignaciones se debe aplicar un cating explicito. Como en el sigiente ejemplo.
+```
+
+        var uno:Int=6
+        var dos:Double=6.0
+        var tres=uno*dos //al hacer operaciones se convierte el resultado al maximo tipo
+  //dos=uno    --este marca error
+ //   uno=dos  --este tambien marca error    
+        //Para ambas aignaciones se requiere un castin directo
+        dos=uno.toDouble()
+        uno=dos.toInt()
+```
 
 
