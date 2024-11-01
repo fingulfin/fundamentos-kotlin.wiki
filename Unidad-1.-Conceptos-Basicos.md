@@ -61,3 +61,13 @@ Sin embargo, podemos obviar la sinataxis **:Int** si asignamos como sigue
   val valor2=5
 ```
 Al hacer la asignacion omitimos la declaracion y se infiera el tipo al hacer la aignacion al tipo de dat, en este caso al asignar al entero **5**.
+
+** Ejercicios
+1. Crear una variable llamada edad1 y asigname el valor de 42, crea una variable edad2 y asignale el valor de 21
+2. Crea una constante llamada prom1 y asignala a la operacion (edad1+edad2)/2
+3. Imprime el resultado, por que es incorrecto el rsultado?.
+4. Modifica la operacion para que el resultado sea correcto.
+
+## La clase String
+
+Al igual que en Java la clase **String** es una de las mas utilizadas, pero tiene aqui en **Kotlin** algunas diferencias.
