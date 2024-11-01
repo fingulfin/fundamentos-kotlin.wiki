@@ -49,5 +49,15 @@ La conversion de datos o prmocion entre tipos de datos es NO ES directa en ningu
         dos=uno.toDouble()
         uno=dos.toInt()
 ```
+## Inferencia de tipos
 
-
+En los ejemplos anteriores vimos que para declarar y asignar usamos la sintaxis
+```
+ val valor:Int=5
+```
+Sin embargo, podemos obviar la sinataxis **:Int** si asignamos como sigue
+```
+//Inferencia de tipo a entero al hacer la asignacion
+  val valor2=5
+```
+Al hacer la asignacion omitimos la declaracion y se infiera el tipo al hacer la aignacion al tipo de dat, en este caso al asignar al entero **55**.
