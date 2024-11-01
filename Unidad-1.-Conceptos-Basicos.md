@@ -36,5 +36,7 @@ Las variables se definen con al palabra **var**, y estas pueden reasignarse, tal
 
 Desarrolla un programa oara que puedas convertir 28 grados centrigados a Farenheit y otra para convetir 68 Farenheit a centigrados.
 
+##  Conversion de datos
+La conversion de datos o prmocion entre tipos de datos es directa solo en caso de asignacion de un dato mas pequeño a uno mas grande. Cuando se requiera hacer la asignacion de uno grande a peque@o se debera aplicar un cating explicito. Como en el sigiente ejemplo.
 
 
