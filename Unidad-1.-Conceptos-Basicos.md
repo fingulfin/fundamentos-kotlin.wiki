@@ -60,4 +60,4 @@ Sin embargo, podemos obviar la sinataxis **:Int** si asignamos como sigue
 //Inferencia de tipo a entero al hacer la asignacion
   val valor2=5
 ```
-Al hacer la asignacion omitimos la declaracion y se infiera el tipo al hacer la aignacion al tipo de dat, en este caso al asignar al entero **55**.
+Al hacer la asignacion omitimos la declaracion y se infiera el tipo al hacer la aignacion al tipo de dat, en este caso al asignar al entero **5**.
