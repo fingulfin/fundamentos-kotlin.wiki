@@ -87,3 +87,16 @@ Tambien permite el template con variables numericas e incluso realizar operacion
  val opercion1=" Vamos a ver el rsultao de ${4*5}"
      println(opercion1)
 ```
+
+Tambien podemos crear Strings de multiples lineas como en el siguiente ejemplo.
+
+```
+ val multilinea=""""
+     |primera
+     |seguna linea
+     | tercer
+     """.trimMargin()
+     print(multilinea)
+```
+## Pairs y Triples
+Un **par** en kotlin es el equivalente al concepto de coordenanda en 2D y un **triple** es el equivalente a una coordenanda en 3D.
