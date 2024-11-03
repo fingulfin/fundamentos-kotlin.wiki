@@ -81,3 +81,9 @@ U String se delcra de la siuiente manera y puede conatenerse con otros Strings. 
 
      println(cadena3)
 ```
+
+Tambien permite el template con variables numericas e incluso realizar operaciones matematicas mientras esten encerrdas entre **{ }**, como se muestra en el siguiente ejemplo.
+```
+ val opercion1=" Vamos a ver el rsultao de ${4*5}"
+     println(opercion1)
+```
