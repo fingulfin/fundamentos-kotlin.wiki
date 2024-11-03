@@ -71,3 +71,13 @@ Al hacer la asignacion omitimos la declaracion y se infiera el tipo al hacer la 
 ## La clase String
 
 Al igual que en Java la clase **String** es una de las mas utilizadas, pero tiene aqui en **Kotlin** algunas diferencias.
+U String se delcra de la siuiente manera y puede conatenerse con otros Strings. Tambien peude construirse un String mediante los Strings template, que tambien se ilstra en el siguiente ejemplo.
+
+```
+ println("adenas de caracteres")
+     var cadena1:String="Hola mundo"
+     var cadena2="Juan "+cadena1
+     var cadena3=" hola cmo estas $cadena2"
+
+     println(cadena3)
+```
