@@ -110,8 +110,16 @@ Un **par** en kotlin es el equivalente al concepto de coordenanda en 2D y un **t
 ```
 ## Tipo Any, Unit y Nothing
 
-**Any** SE cupa ara asignar vatiable de cualqueir clas cuando no tenemos certeza del tipo de vaiable que vamos a usar. POr ejemplo
+**Any** SE cupa ara asignar vatiable de cualqueir clas cuando no tenemos certeza del tipo de vaiable que vamos a usar. Por su parte el tipo de dato **Unit** es un objeto que representa el tipo de retorno **void**. Si una funcion no tiene el tipo de retorno especifiado pro defecto es **Unit**.  Lo anterior se ilustra en los siguientes ejemplos.
 
 ```
+ var algo1:Any=6
+    var algo2:Any="Hola mundo"
+    
+    
+}
 
+fun saludar():Unit{
+    println("Hola mundo")
+}
 ```
