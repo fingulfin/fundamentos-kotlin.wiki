@@ -99,4 +99,19 @@ Tambien podemos crear Strings de multiples lineas como en el siguiente ejemplo.
      print(multilinea)
 ```
 ## Pairs y Triples
-Un **par** en kotlin es el equivalente al concepto de coordenanda en 2D y un **triple** es el equivalente a una coordenanda en 3D.
+Un **par** en kotlin es el equivalente al concepto de coordenanda en 2D y un **triple** es el equivalente a una coordenanda en 3D. A continuacion se muestra un ejemplo de estas dos clases.
+```
+  println("Pares y triples")
+    val par:Pair<Int,Int> = Pair(2,5)
+    println(par)
+    var coord=Triple(4,2,8)
+    //Accedemos a los valoes  de la siguiente manera
+    println(" Primera coord ${coord.first} , Seguna: ${coord.second} ultimo: ${coord.third}")
+```
+## Tipo Any, Unit y Nothing
+
+**Any** SE cupa ara asignar vatiable de cualqueir clas cuando no tenemos certeza del tipo de vaiable que vamos a usar. POr ejemplo
+
+```
+
+```
