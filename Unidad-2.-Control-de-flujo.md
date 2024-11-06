@@ -16,3 +16,11 @@ La expresion **if** basia lleva la siguiente estructura:
     }
 
 ```
+
+##  La Clase Range
+
+El tipo de dato **Range** nos permite expresar una secuencia  de enteros. Como se muestra en el siguiete ejemplo.
+
+```
+
+```
